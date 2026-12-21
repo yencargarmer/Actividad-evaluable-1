@@ -16,7 +16,7 @@ class Furgoneta extends Vehiculo{
     }
 
     public function cargar(float $kg): void{
-        $this->kgCargados +=max(0, $kg)
+        $this->kgcargado +=max(0, $kg);
     }
 
     public function calcularPrecio(int $minutos): float {

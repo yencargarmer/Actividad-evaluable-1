@@ -15,7 +15,7 @@ class Vehiculo{
     }
 
     public function setMatricula($matricula){
-        $this->matricual = empty($matricula) ? "0000AAA" : $matricula
+        $this->matricual = empty($matricula) ? "0000AAA" : $matricula;
     }
 
     public function getTarifaMinuto(){
@@ -35,20 +35,20 @@ class Vehiculo{
     }
 
     public function calcularPrecio(int $minutos) : float{
-        return $this->tarifaMinuto * $minutos
+        return $this->tarifaMinuto * $minutos;
     }
 
     public function marcaOcupada() : void{
-        return $this->disponible = false;
+        $this->disponible = false;
     }
 
     public function liberar() :void{
-        return $this->disponible = true;
+        $this->disponible = true;
     }
+    public function getInfo(): string {
+    $estado = $this->disponible ? "disponible" : "ocupado";
+    return "Matricula: {$this->matricula} | Estado:{$estado} | Tarifa: {$this->tarifaMinuto}";
+}
 
-    public function getInfo(): string{
-        $estado = $this->disponible ? "disponible" : ocupado;
-        return "Matricula: {$this->matricula} | Estado:{$estado} | Tarifa: {$this->tarifaMinuto} €/min";
-    }
 
 }
