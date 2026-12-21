@@ -31,7 +31,7 @@ class Vehiculo{
     }
 
     public function setDisponible($disponible){
-        return $this->disponible;
+        $this->disponible = $disponible;
     }
 
     public function calcularPrecio(int $minutos) : float{
