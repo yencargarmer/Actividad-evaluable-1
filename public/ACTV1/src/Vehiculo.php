@@ -46,4 +46,9 @@ class Vehiculo{
         return $this->disponible = true;
     }
 
+    public function getInfo(): string{
+        $estado = $this->disponible ? "disponible" : ocupado;
+        return "Matricula: {$this->matricula} | Estado:{$estado} | Tarifa: {$this->tarifaMinuto} €/min";
+    }
+
 }
